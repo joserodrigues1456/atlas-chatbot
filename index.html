@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Atlas</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Baskervville:ital,wght@0,400..700;1,400..700&family=Orbitron:wght@400..900&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <section class="atlas-hero">
+    <video class="hero-bg-video" autoplay muted loop playsinline preload="metadata">
+      <source src="video/video.mp4" type="video/mp4">
+    </video>
+
+    <div class="hero-overlay"></div>
+
+    <header class="atlas-header">
+      <div class="atlas-header-container">
+        <a href="#" class="atlas-logo">
+          <img src="images/atlaslogo.png" alt="ATLAS logo">
+        </a>
+
+        <nav class="atlas-nav">
+          <a href="#">About</a>
+          <a href="#">Countries</a>
+          <a href="pricing.html">Pricing</a>
+        </nav>
+
+        <div class="atlas-actions">
+          <a href="login.html" class="btn btn-outline">Log In</a>
+          <a href="#" class="btn btn-primary">Get Started</a>
+        </div>
+      </div>
+    </header>
+
+    <div class="atlas-hero-content">
+      <h1>Atlas</h1>
+      <p class="hero-text">
+        An intelligent guide to <strong>exploring the world</strong>. Discover countries,
+        cultures, history, and geographies — with the help of specialized artificial intelligence.
+      </p>
+
+      <div class="hero-mini-chat">
+        <div class="mini-chat-header">
+        </div>
+
+        <div class="mini-chat-conversation">
+          <div class="chat-row user-row">
+            <div class="chat-bubble user-bubble">
+              <p class="chat-label">USER</p>
+              <p>Best countries for solo travel?</p>
+            </div>
+          </div>
+
+          <div class="chat-row ai-row">
+            <div class="chat-bubble ai-bubble">
+              <p class="chat-label">ATLAS</p>
+              <p>
+                🇯🇵 Japan, 🇵🇹 Portugal and 🇨🇦 Canada are among the safest
+                and most welcoming destinations for solo travelers.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="mini-chat-input-wrap">
+          <i class="bi bi-search"></i>
+          <input type="text" placeholder="Ask Atlas anything about a country..." />
+          <button type="button">Send</button>
+        </div>
+      </div>
+
+      <div class="atlas-cta">
+        <a href="chatbot.html" class="btn btn-primary">Talk to ATLAS</a>
+        <a href="#" class="btn btn-outline light">Explore Countries</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="atlas-about">
+
+    <!-- LEFT -->
+    <div class="about-left">
+      <div class="section-label">
+        <div class="section-label-icon">ⓘ</div>
+        <p>What is Atlas</p>
+      </div>
+
+      <h2 class="about-heading">
+        The world is vast.<br>
+        Atlas makes it closer.
+      </h2>
+
+      <div class="about-body">
+        <p>
+          Built for the curious. Powered by AI. Atlas turns complex global knowledge into conversations anyone can have.
+        </p>
+        <p>
+          From history and culture to geography and travel, Atlas transforms complex global knowledge into intelligent
+          conversations.
+          <strong>
+            Ask. Explore. Discover. </strong>
+        </p>
+      </div>
+
+      <a href="#" class="btn-secondary">
+        Get Started
+      </a>
+    </div>
+
+    <div class="about-cards">
+
+      <div class="feature-card card-1">
+        <div class="card-inner">
+          <div class="card-icon icon-blue"><i class="bi bi-globe-americas"></i></div>
+          <p class="card-title">Country Intelligence</p>
+          <p class="card-desc">
+            Explore detailed AI-powered insights about countries, cultures and global data.
+          </p>
+        </div>
+      </div>
+
+      <div class="feature-card card-2">
+        <div class="card-inner">
+          <div class="card-icon icon-cyan"><i class="bi bi-calendar-date"></i></div>
+          <p class="card-title">Smart Travel Planning</p>
+          <p class="card-desc">
+            Generate personalized itineraries and discover destinations instantly.
+          </p>
+        </div>
+      </div>
+
+      <div class="feature-card card-3">
+        <div class="card-inner">
+          <div class="card-icon icon-purple"><i class="bi bi-compass"></i></div>
+          <p class="card-title">Personalized Itineraries</p>
+          <p class="card-desc">
+            Plan your perfect trip tailored to your interests and travel style.
+          </p>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+  <div class="divider"></div>
+
+  <section class="how-it-works">
+    <div class="container">
+      <div class="mb-5">
+        <div class="section-label mb-4">
+          <div class="section-label-icon"><i class="bi bi-map"></i></div>
+          <p>HOW IT WORKS</p>
+        </div>
+
+        <h2 class="about-heading">
+          As simple as <br>
+          curiosity.
+        </h2>
+      </div>
+
+      <div class="row g-5">
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="step-card">
+            <div class="step-line"></div>
+            <div class="step-number">01</div>
+            <h3>Create your account</h3>
+            <p>
+              Create an account in seconds — or jump in as a guest. No credit card needed.
+            </p>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="step-card">
+            <div class="step-line"></div>
+            <div class="step-number">02</div>
+            <h3>Choose how to explore</h3>
+            <p>
+              Search by country, filter by topic, or just ask Atlas anything.
+            </p>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="step-card">
+            <div class="step-line"></div>
+            <div class="step-number">03</div>
+            <h3>Discover the world</h3>
+            <p>
+              Get deep, AI-powered answers about any country on the planet.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+    <div class="divider"></div>
+
+  <section class="topics">
+    <div class="container">
+      <div class="mb-5">
+        <div class="section-label mb-4">
+          <div class="section-label-icon"><i class="bi bi-tags"></i></div>
+          <p>Topics</p>
+        </div>
+
+        <h2 class="about-heading">
+          Every question. Every country.
+        </h2>
+      </div>
+
+      <div class="d-flex flex-wrap gap-3">
+        <a href="#" class="country-card-btn text-decoration-none">
+          <i class="bi bi-bank"></i>
+          <p>Capitais</p>
+        </a>
+
+        <a href="#" class="country-card-btn text-decoration-none">
+          <i class="bi bi-egg-fried"></i>
+          <p>Gastronomia</p>
+        </a>
+
+        <a href="#" class="country-card-btn text-decoration-none">
+          <i class="bi bi-file-text"></i>
+          <p>History</p>
+        </a>
+
+        <a href="#" class="country-card-btn text-decoration-none">
+          <i class="bi bi-cloud-sun"></i>
+          <p>Clima</p>
+        </a>
+
+        <a href="#" class="country-card-btn text-decoration-none">
+          <i class="bi bi-translate"></i>
+          <p>Línguas</p>
+        </a>
+
+        <a href="#" class="country-card-btn text-decoration-none">
+          <i class="bi bi-tree"></i>
+          <p>Nature</p>
+        </a>
+
+        <a href="#" class="country-card-btn text-decoration-none">
+          <i class="bi bi-graph-up"></i>
+          <p>Economy</p>
+        </a>
+
+        <a href="#" class="country-card-btn text-decoration-none">
+          <i class="bi bi-palette"></i>
+          <p>Culture</p>
+        </a>
+      </div>
+
+  </section>
+
+  <div class="divider"></div>
+
+  <section class="featured-countries py-5">
+    <div class="container">
+
+      <div class="d-flex justify-content-between align-items-center flex-wrap gap-3 section-top">
+        <div>
+          <div class="section-label mb-4">
+            <div class="section-label-icon"><i class="bi bi-globe"></i></div>
+            <p>FEATURED COUNTRIES</p>
+          </div>
+
+          <h2 class="about-heading">A glimpse of the world.</h2>
+        </div>
+
+        <a href="#" class="view-all-btn text-decoration-none">
+          <i class="bi bi-arrow-right"></i>
+          View all
+        </a>
+      </div>
+
+      <div class="row g-4 mt-2">
+
+        <div class="col-12 col-sm-6 col-lg-4 col-xl-3">
+          <div class="country-card">
+            <div class="country-flag" style="background-image: url('images/flags/Lisbon.jpg');"></div>
+
+            <div class="country-info">
+              <h3>Portugal</h3>
+              <p><i class="bi bi-geo-alt"></i> Lisboa</p>
+              <p><i class="bi bi-people"></i> 10.3M</p>
+              <p><i class="bi bi-globe2"></i> Europe</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-sm-6 col-lg-4 col-xl-3">
+          <div class="country-card">
+            <div class="country-flag" style="background-image: url('images/flags/Brazil.jpg');"></div>
+            <div class="country-info">
+              <h3>Brazil</h3>
+              <p><i class="bi bi-geo-alt"></i> Brasília</p>
+              <p><i class="bi bi-people"></i> 215M</p>
+              <p><i class="bi bi-globe2"></i> South America</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-sm-6 col-lg-4 col-xl-3">
+          <div class="country-card">
+            <div class="country-flag" style="background-image: url('images/flags/Japan.jpg');"></div>
+            <div class="country-info">
+              <h3>Japan</h3>
+              <p><i class="bi bi-geo-alt"></i> Tokyo</p>
+              <p><i class="bi bi-people"></i> 125M</p>
+              <p><i class="bi bi-globe2"></i> Asia</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-sm-6 col-lg-4 col-xl-3">
+          <div class="country-card">
+            <div class="country-flag" style="background-image: url('images/flags/France.jpg');"></div>
+            <div class="country-info">
+              <h3>France</h3>
+              <p><i class="bi bi-geo-alt"></i> Paris</p>
+              <p><i class="bi bi-people"></i> 68M</p>
+              <p><i class="bi bi-globe2"></i> Europe</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-sm-6 col-lg-4 col-xl-3">
+          <div class="country-card">
+            <div class="country-flag" style="background-image: url('images/flags/Germany.jpg');"></div>
+            <div class="country-info">
+              <h3>Germany</h3>
+              <p><i class="bi bi-geo-alt"></i> Berlin</p>
+              <p><i class="bi bi-people"></i> 84M</p>
+              <p><i class="bi bi-globe2"></i> Europe</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-sm-6 col-lg-4 col-xl-3">
+          <div class="country-card">
+            <div class="country-flag" style="background-image: url('images/flags/India.jpg');"></div>
+            <div class="country-info">
+              <h3>India</h3>
+              <p><i class="bi bi-geo-alt"></i> New Delhi</p>
+              <p><i class="bi bi-people"></i> 1.4B</p>
+              <p><i class="bi bi-globe2"></i> Asia</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-sm-6 col-lg-4 col-xl-3">
+          <div class="country-card">
+            <div class="country-flag" style="background-image: url('images/flags/China.jpg');"></div>
+            <div class="country-info">
+              <h3>China</h3>
+              <p><i class="bi bi-geo-alt"></i> Beijing</p>
+              <p><i class="bi bi-people"></i> 1.4B</p>
+              <p><i class="bi bi-globe2"></i> Asia</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-sm-6 col-lg-4 col-xl-3">
+          <div class="country-card">
+            <div class="country-flag" style="background-image: url('images/flags/USA.jpg');"></div>
+            <div class="country-info">
+              <h3>USA</h3>
+              <p><i class="bi bi-geo-alt"></i> Washington D.C.</p>
+              <p><i class="bi bi-people"></i> 331M</p>
+              <p><i class="bi bi-globe2"></i> North America</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+<footer class="atlas-footer">
+  <div class="container px-5 align-content-center justify-content-center">
+    <div class="row align-items-end gy-5">
+      
+      <div class="col-12 col-lg-6">
+        <p class="footer-eyebrow mb-3">ATLAS / AI WORLD GUIDE</p>
+        <h2 class="footer-heading mb-4">
+          Every country holds a story.
+        </h2>
+        <p class="footer-description mb-0">
+          Atlas turns countries, cultures, history and travel ideas into instant, intelligent answers.
+        </p>
+      </div>
+
+      <div class="col-12 col-lg-5">
+        <div class="row g-4">
+          <div class="col-6">
+            <p class="footer-label">Navigate</p>
+            <ul class="list-unstyled mb-0">
+              <li><a href="#" class="footer-link">About</a></li>
+              <li><a href="#" class="footer-link">Countries</a></li>
+              <li><a href="#" class="footer-link">Pricing</a></li>
+            </ul>
+          </div>
+
+          <div class="col-6">
+            <p class="footer-label">Connect</p>
+            <ul class="list-unstyled mb-0">
+              <li><a href="#" class="footer-link">Contact</a></li>
+              <li><a href="#" class="footer-link">Privacy</a></li>
+              <li><a href="#" class="footer-link">Instagram</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom d-flex flex-column flex-md-row justify-content-between align-items-md-center">
+      <p class="footer-copy">© 2026 Atlas</p>
+      <p class="footer-meta">Designed for exploration</p>
+    </div>
+</footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>

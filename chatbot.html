@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Atlas UI Replica</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="sidebar-group">
+        <a href="index.html" class="atlas-logo">
+          <img src="images/atlaslogo.png" alt="ATLAS logo">
+        </a>
+        <button class="icon-btn small" aria-label="Adicionar">
+          <i class="bi bi-plus-lg"></i>
+        </button>
+      </div>
+
+      <div class="sidebar-group">
+        <button class="icon-btn-gear" aria-label="Definições">
+          <i class="bi bi-gear"></i>
+        </button>
+        <button class="icon-btn-user" aria-label="Perfil">
+          <i class="bi bi-person-circle"></i>
+        </button>
+      </div>
+    </aside>
+
+    <main class="main">
+      <section class="hero">
+        <div class="brand text-center">
+          <h1>Atlas</h1>
+          <p>descubra o seu melhor destino</p>
+        </div>
+
+        <div class="prompt-box">
+          <div class="prompt-inner">
+            <div class="left-tools">
+              <button class="search-ring" aria-label="Pesquisar">
+                <i class="bi bi-search"></i>
+              </button>
+              <button class="mini" aria-label="Imagem">
+                <i class="bi bi-images"></i>
+              </button>
+            </div>
+
+            <div class="right-tools">
+              <button class="mic" aria-label="Microfone">
+                <i class="bi bi-mic"></i>
+              </button>
+              <button class="mini blue" aria-label="Enviar">
+                <i class="bi bi-arrow-right"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

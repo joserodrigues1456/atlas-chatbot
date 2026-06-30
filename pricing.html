@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pricing - Atlas</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Baskervville:ital,wght@0,400..700;1,400..700&family=Space+Mono:wght@400;500;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <header class="atlas-header">
+      <div class="atlas-header-container">
+        <a href="index.html" class="atlas-logo">
+          <img src="images/atlaslogo.png" alt="ATLAS logo">
+        </a>
+
+        <nav class="atlas-nav">
+          <a href="#">About</a>
+          <a href="#">Countries</a>
+          <a href="pricing.html">Pricing</a>
+        </nav>
+
+        <div class="atlas-actions">
+          <a href="login.html" class="btn btn-outline">Log In</a>
+          <a href="#" class="btn btn-primary">Get Started</a>
+        </div>
+      </div>
+    </header>
+
+    <main class="container px-4">
+        <section class="pricing-header">
+            <div class="pricing-eyebrow">EXPLORATION PLANS</div>
+            <h1 class="pricing-title">Explore without limits.</h1>
+            <p class="pricing-subtitle">From casual curiosity to deep global exploration.</p>
+
+            <div class="billing-toggle d-flex align-items-center justify-content-center gap-3 flex-wrap">
+                <p class="billing-label mb-0">Monthly</p>
+                <label class="toggle-switch">
+                    <input type="checkbox" id="billingToggle">
+                    <div class="toggle-slider"></div>
+                </label>
+                <div class="billing-label-group">
+                    <p class="billing-label mb-0">Yearly</p>
+                    <p class="save-badge">SAVE 20%</p>
+                </div>
+            </div>
+        </section>
+
+        <div class="pricing-grid">
+
+            <!-- FREE -->
+            <div class="pricing-card">
+                <p class="plan-name">Free</p>
+                <p class="plan-tagline">Try Atlas with no commitment.</p>
+                <div class="plan-price">
+                    <div class="price-row">
+                        <p class="price-currency">€</p>
+                        <p class="price-amount" id="freePrice">0</p>
+                    </div>
+                </div>
+                <ul class="features-list">
+                    <li><i class="bi bi-check2"></i> 10–20 messages per day</li>
+                    <li><i class="bi bi-check2"></i> Basic country exploration</li>
+                    <li><i class="bi bi-check2"></i> Basic country insights</li>
+                    <li><i class="bi bi-check2"></i> Limited chat history</li>
+                    <li class="muted-feature"><i class="bi bi-x"></i> AI country comparisons</li>
+                    <li class="muted-feature"><i class="bi bi-x"></i> Smart travel planning</li>
+                    <li class="muted-feature"><i class="bi bi-x"></i> Interactive maps</li>
+                </ul>
+                <a href="#" class="btn btn-outline-light btn-lg btn-plan-free d-flex align-items-center justify-content-center">Start Exploring</a>
+            </div>
+
+            <div class="pricing-card featured">
+                <div class="featured-badge"><i class="bi bi-star-fill"></i> Most Popular</div>
+                <p class="plan-name">Pro</p>
+                <p class="plan-tagline">The main plan for serious explorers.</p>
+                <div class="plan-price">
+                    <div class="price-row">
+                        <p class="price-currency">€</p>
+                        <p class="price-amount" id="proPrice">12</p>
+                    </div>
+                    <div class="price-period" id="proPeriod">per month, billed monthly</div>
+                </div>
+                <ul class="features-list">
+                    <li><i class="bi bi-check2"></i> Unlimited conversations</li>
+                    <li><i class="bi bi-check2"></i> AI country comparisons</li>
+                    <li><i class="bi bi-check2"></i> Smart travel planning</li>
+                    <li><i class="bi bi-check2"></i> Personalized recommendations</li>
+                    <li><i class="bi bi-check2"></i> Save chat history</li>
+                    <li><i class="bi bi-check2"></i> Faster responses</li>
+                    <li><i class="bi bi-check2"></i> Interactive maps</li>
+                    <li><i class="bi bi-check2"></i> Advanced cultural & historical insights</li>
+                </ul>
+                <a href="#" class="btn btn-primary btn-lg btn-plan-pro d-flex align-items-center justify-content-center">Upgrade to Pro</a>
+            </div>
+
+            <div class="pricing-card premium">
+                <p class="plan-name">Elite</p>
+                <p class="plan-tagline">For those who want to go beyond borders.</p>
+                <div class="plan-price">
+                    <div class="price-row">
+                        <p class="price-currency">€</p>
+                        <p class="price-amount" id="explorerPrice">29</p>
+                    </div>
+                    <div class="price-period" id="explorerPeriod">per month, billed monthly</div>
+                </div>
+                <ul class="features-list">
+                    <li><i class="bi bi-check2"></i> Everything in Pro</li>
+                    <li><i class="bi bi-check2"></i> AI trip generation</li>
+                    <li><i class="bi bi-check2"></i> Deep research mode</li>
+                    <li><i class="bi bi-check2"></i> Visa & relocation assistant</li>
+                    <li><i class="bi bi-check2"></i> Real-time travel information</li>
+                    <li><i class="bi bi-check2"></i> Multi-language conversations</li>
+                    <li><i class="bi bi-check2"></i> Export itineraries & PDFs</li>
+                    <li><i class="bi bi-check2"></i> Priority access to new features</li>
+                </ul>
+                <a href="#" class="btn btn-primary btn-lg btn-plan-elite d-flex align-items-center justify-content-center">Go Beyond Borders</a>
+            </div>
+
+        </div>
+
+        <div class="section-divider"></div>
+
+        <section class="faq-section">
+            <h2 class="faq-title">Questions & Answers</h2>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    Can I cancel anytime?
+                    <i class="bi bi-plus-lg"></i>
+                </div>
+                <div class="faq-answer">Yes, you can cancel your subscription at any time. You'll keep access until the
+                    end of your billing period.</div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    Is there a free trial for Pro?
+                    <i class="bi bi-plus-lg"></i>
+                </div>
+                <div class="faq-answer">The Free plan lets you explore Atlas before committing. We may offer a Pro trial
+                    in the future — stay tuned.</div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    What payment methods do you accept?
+                    <i class="bi bi-plus-lg"></i>
+                </div>
+                <div class="faq-answer">We accept all major credit cards and PayPal. All payments are processed
+                    securely.</div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    Can I switch plans later?
+                    <i class="bi bi-plus-lg"></i>
+                </div>
+                <div class="faq-answer">Absolutely. You can upgrade or downgrade your plan at any time from your account
+                    settings.</div>
+            </div>
+
+        </section>
+
+    </main>
+
+    <div class="section-divider"></div>
+
+    <footer class="atlas-footer">
+        <div class="container px-5 align-content-center justify-content-center">
+            <div class="row align-items-end gy-5">
+
+                <div class="col-12 col-lg-6">
+                    <p class="footer-eyebrow mb-3">ATLAS / AI WORLD GUIDE</p>
+                    <h2 class="footer-heading mb-4">
+                        Every country holds a story.
+                    </h2>
+                    <p class="footer-description mb-0">
+                        Atlas turns countries, cultures, history and travel ideas into instant, intelligent answers.
+                    </p>
+                </div>
+
+                <div class="col-12 col-lg-5">
+                    <div class="row g-4">
+                        <div class="col-6">
+                            <p class="footer-label">Navigate</p>
+                            <ul class="list-unstyled mb-0">
+                                <li><a href="#" class="footer-link">About</a></li>
+                                <li><a href="#" class="footer-link">Countries</a></li>
+                                <li><a href="#" class="footer-link">Pricing</a></li>
+                            </ul>
+                        </div>
+
+                        <div class="col-6">
+                            <p class="footer-label">Connect</p>
+                            <ul class="list-unstyled mb-0">
+                                <li><a href="#" class="footer-link">Contact</a></li>
+                                <li><a href="#" class="footer-link">Privacy</a></li>
+                                <li><a href="#" class="footer-link">Instagram</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom d-flex flex-column flex-md-row justify-content-between align-items-md-center">
+                <p class="footer-copy">© 2026 Atlas</p>
+                <p class="footer-meta">Designed for exploration</p>
+            </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+        // Billing toggle
+        const toggle = document.getElementById('billingToggle');
+        const proPrice = document.getElementById('proPrice');
+        const explorerPrice = document.getElementById('explorerPrice');
+        const proPeriod = document.getElementById('proPeriod');
+        const explorerPeriod = document.getElementById('explorerPeriod');
+
+        toggle.addEventListener('change', () => {
+            if (toggle.checked) {
+                proPrice.textContent = '10';
+                explorerPrice.textContent = '23';
+                proPeriod.textContent = 'per month, billed yearly';
+                explorerPeriod.textContent = 'per month, billed yearly';
+            } else {
+                proPrice.textContent = '12';
+                explorerPrice.textContent = '29';
+                proPeriod.textContent = 'per month, billed monthly';
+                explorerPeriod.textContent = 'per month, billed monthly';
+            }
+        });
+
+        // FAQ accordion
+        document.querySelectorAll('.faq-question').forEach(q => {
+            q.addEventListener('click', () => {
+                const item = q.parentElement;
+                const isOpen = item.classList.contains('open');
+                document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+                if (!isOpen) item.classList.add('open');
+            });
+        });
+    </script>
+
+</body>
+
+</html>
